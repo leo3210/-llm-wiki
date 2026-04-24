@@ -1,0 +1,221 @@
+{
+  "nodes": [
+    {
+      "id": "coded-electrode",
+      "label": "编码电极",
+      "type": "concept",
+      "color": "#4CAF50",
+      "source_count": 1,
+      "confidence": "low",
+      "file": "wiki\\concepts\\coded-electrode.md"
+    },
+    {
+      "id": "liquid-metal",
+      "label": "液态金属",
+      "type": "concept",
+      "color": "#4CAF50",
+      "source_count": 1,
+      "confidence": "low",
+      "file": "wiki\\concepts\\liquid-metal.md"
+    },
+    {
+      "id": "ptfe-etching",
+      "label": "PTFE 刻蚀",
+      "type": "concept",
+      "color": "#4CAF50",
+      "source_count": 1,
+      "confidence": "low",
+      "file": "wiki\\concepts\\ptfe-etching.md"
+    },
+    {
+      "id": "self-powered-sensor",
+      "label": "自供能传感器",
+      "type": "concept",
+      "color": "#4CAF50",
+      "source_count": 1,
+      "confidence": "low",
+      "file": "wiki\\concepts\\self-powered-sensor.md"
+    },
+    {
+      "id": "triboelectric-nanogenerator",
+      "label": "摩擦纳米发电机",
+      "type": "concept",
+      "color": "#4CAF50",
+      "source_count": 1,
+      "confidence": "low",
+      "file": "wiki\\concepts\\triboelectric-nanogenerator.md"
+    },
+    {
+      "id": "beijing-institute-of-nanoenergy-and-nanosystems",
+      "label": "Beijing Institute of Nanoenergy and Nanosystems",
+      "type": "entity",
+      "color": "#2196F3",
+      "source_count": 0,
+      "confidence": "unknown",
+      "file": "wiki\\entities\\beijing-institute-of-nanoenergy-and-nanosystems.md"
+    },
+    {
+      "id": "georgia-institute-of-technology",
+      "label": "Georgia Institute of Technology",
+      "type": "entity",
+      "color": "#2196F3",
+      "source_count": 0,
+      "confidence": "unknown",
+      "file": "wiki\\entities\\georgia-institute-of-technology.md"
+    },
+    {
+      "id": "southwest-jiaotong-university",
+      "label": "Southwest Jiaotong University",
+      "type": "entity",
+      "color": "#2196F3",
+      "source_count": 0,
+      "confidence": "unknown",
+      "file": "wiki\\entities\\southwest-jiaotong-university.md"
+    },
+    {
+      "id": "zhong-lin-wang",
+      "label": "Zhong Lin Wang",
+      "type": "entity",
+      "color": "#2196F3",
+      "source_count": 0,
+      "confidence": "unknown",
+      "file": "wiki\\entities\\zhong-lin-wang.md"
+    },
+    {
+      "id": "3d-acceleration-sensor-teng",
+      "label": "All-in-One 3D Acceleration Sensor Based on Coded Liquid-Metal Triboelectric Nanogenerator",
+      "type": "source",
+      "color": "#FF9800",
+      "source_count": 0,
+      "confidence": "unknown",
+      "file": "wiki\\sources\\3d-acceleration-sensor-teng.md"
+    }
+  ],
+  "links": [
+    {
+      "source": "coded-electrode",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "liquid-metal",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "ptfe-etching",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "self-powered-sensor",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "triboelectric-nanogenerator",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "beijing-institute-of-nanoenergy-and-nanosystems",
+      "target": "triboelectric-nanogenerator",
+      "type": "wikilink"
+    },
+    {
+      "source": "beijing-institute-of-nanoenergy-and-nanosystems",
+      "target": "self-powered-sensor",
+      "type": "wikilink"
+    },
+    {
+      "source": "beijing-institute-of-nanoenergy-and-nanosystems",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "georgia-institute-of-technology",
+      "target": "triboelectric-nanogenerator",
+      "type": "wikilink"
+    },
+    {
+      "source": "georgia-institute-of-technology",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "southwest-jiaotong-university",
+      "target": "triboelectric-nanogenerator",
+      "type": "wikilink"
+    },
+    {
+      "source": "southwest-jiaotong-university",
+      "target": "liquid-metal",
+      "type": "wikilink"
+    },
+    {
+      "source": "southwest-jiaotong-university",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "zhong-lin-wang",
+      "target": "triboelectric-nanogenerator",
+      "type": "wikilink"
+    },
+    {
+      "source": "zhong-lin-wang",
+      "target": "self-powered-sensor",
+      "type": "wikilink"
+    },
+    {
+      "source": "zhong-lin-wang",
+      "target": "3d-acceleration-sensor-teng",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "triboelectric-nanogenerator",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "liquid-metal",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "coded-electrode",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "self-powered-sensor",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "ptfe-etching",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "zhong-lin-wang",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "beijing-institute-of-nanoenergy-and-nanosystems",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "southwest-jiaotong-university",
+      "type": "wikilink"
+    },
+    {
+      "source": "3d-acceleration-sensor-teng",
+      "target": "georgia-institute-of-technology",
+      "type": "wikilink"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.2draft" version="1.2">
+    <meta lastmodifieddate="2026-04-24">
+        <creator>Knowledge Base Exporter</creator>
+        <description>Knowledge Graph Export</description>
+    </meta>
+    <graph defaultedgetype="undirected">
+        <attributes class="node">
+            <attribute id="0" title="type" type="string"/>
+            <attribute id="1" title="source_count" type="integer"/>
+            <attribute id="2" title="confidence" type="string"/>
+        </attributes>
+        <nodes>
+            <node id="coded-electrode" label="编码电极">
+                <attvalues>
+                    <attvalue for="0" value="concept"/>
+                    <attvalue for="1" value="1"/>
+                    <attvalue for="2" value="low"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="76" g="175" b="80"/>
+            </node>
+            <node id="liquid-metal" label="液态金属">
+                <attvalues>
+                    <attvalue for="0" value="concept"/>
+                    <attvalue for="1" value="1"/>
+                    <attvalue for="2" value="low"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="76" g="175" b="80"/>
+            </node>
+            <node id="ptfe-etching" label="PTFE 刻蚀">
+                <attvalues>
+                    <attvalue for="0" value="concept"/>
+                    <attvalue for="1" value="1"/>
+                    <attvalue for="2" value="low"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="76" g="175" b="80"/>
+            </node>
+            <node id="self-powered-sensor" label="自供能传感器">
+                <attvalues>
+                    <attvalue for="0" value="concept"/>
+                    <attvalue for="1" value="1"/>
+                    <attvalue for="2" value="low"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="76" g="175" b="80"/>
+            </node>
+            <node id="triboelectric-nanogenerator" label="摩擦纳米发电机">
+                <attvalues>
+                    <attvalue for="0" value="concept"/>
+                    <attvalue for="1" value="1"/>
+                    <attvalue for="2" value="low"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="76" g="175" b="80"/>
+            </node>
+            <node id="beijing-institute-of-nanoenergy-and-nanosystems" label="Beijing Institute of Nanoenergy and Nanosystems">
+                <attvalues>
+                    <attvalue for="0" value="entity"/>
+                    <attvalue for="1" value="0"/>
+                    <attvalue for="2" value="unknown"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="33" g="150" b="243"/>
+            </node>
+            <node id="georgia-institute-of-technology" label="Georgia Institute of Technology">
+                <attvalues>
+                    <attvalue for="0" value="entity"/>
+                    <attvalue for="1" value="0"/>
+                    <attvalue for="2" value="unknown"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="33" g="150" b="243"/>
+            </node>
+            <node id="southwest-jiaotong-university" label="Southwest Jiaotong University">
+                <attvalues>
+                    <attvalue for="0" value="entity"/>
+                    <attvalue for="1" value="0"/>
+                    <attvalue for="2" value="unknown"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="33" g="150" b="243"/>
+            </node>
+            <node id="zhong-lin-wang" label="Zhong Lin Wang">
+                <attvalues>
+                    <attvalue for="0" value="entity"/>
+                    <attvalue for="1" value="0"/>
+                    <attvalue for="2" value="unknown"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="33" g="150" b="243"/>
+            </node>
+            <node id="3d-acceleration-sensor-teng" label="All-in-One 3D Acceleration Sensor Based on Coded Liquid-Metal Triboelectric Nanogenerator">
+                <attvalues>
+                    <attvalue for="0" value="source"/>
+                    <attvalue for="1" value="0"/>
+                    <attvalue for="2" value="unknown"/>
+                </attvalues>
+                <viz:color xmlns:viz="http://www.gexf.net/1.2draft/viz" r="255" g="152" b="0"/>
+            </node>
+        </nodes>
+        <edges>
+            <edge id="0" source="coded-electrode" target="3d-acceleration-sensor-teng"/>
+            <edge id="1" source="liquid-metal" target="3d-acceleration-sensor-teng"/>
+            <edge id="2" source="ptfe-etching" target="3d-acceleration-sensor-teng"/>
+            <edge id="3" source="self-powered-sensor" target="3d-acceleration-sensor-teng"/>
+            <edge id="4" source="triboelectric-nanogenerator" target="3d-acceleration-sensor-teng"/>
+            <edge id="5" source="beijing-institute-of-nanoenergy-and-nanosystems" target="triboelectric-nanogenerator"/>
+            <edge id="6" source="beijing-institute-of-nanoenergy-and-nanosystems" target="self-powered-sensor"/>
+            <edge id="7" source="beijing-institute-of-nanoenergy-and-nanosystems" target="3d-acceleration-sensor-teng"/>
+            <edge id="8" source="georgia-institute-of-technology" target="triboelectric-nanogenerator"/>
+            <edge id="9" source="georgia-institute-of-technology" target="3d-acceleration-sensor-teng"/>
+            <edge id="10" source="southwest-jiaotong-university" target="triboelectric-nanogenerator"/>
+            <edge id="11" source="southwest-jiaotong-university" target="liquid-metal"/>
+            <edge id="12" source="southwest-jiaotong-university" target="3d-acceleration-sensor-teng"/>
+            <edge id="13" source="zhong-lin-wang" target="triboelectric-nanogenerator"/>
+            <edge id="14" source="zhong-lin-wang" target="self-powered-sensor"/>
+            <edge id="15" source="zhong-lin-wang" target="3d-acceleration-sensor-teng"/>
+            <edge id="16" source="3d-acceleration-sensor-teng" target="triboelectric-nanogenerator"/>
+            <edge id="17" source="3d-acceleration-sensor-teng" target="liquid-metal"/>
+            <edge id="18" source="3d-acceleration-sensor-teng" target="coded-electrode"/>
+            <edge id="19" source="3d-acceleration-sensor-teng" target="self-powered-sensor"/>
+            <edge id="20" source="3d-acceleration-sensor-teng" target="ptfe-etching"/>
+            <edge id="21" source="3d-acceleration-sensor-teng" target="zhong-lin-wang"/>
+            <edge id="22" source="3d-acceleration-sensor-teng" target="beijing-institute-of-nanoenergy-and-nanosystems"/>
+            <edge id="23" source="3d-acceleration-sensor-teng" target="southwest-jiaotong-university"/>
+            <edge id="24" source="3d-acceleration-sensor-teng" target="georgia-institute-of-technology"/>
+        </edges>
+    </graph>
+</gexf>
